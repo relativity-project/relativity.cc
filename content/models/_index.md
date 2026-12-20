@@ -13,50 +13,50 @@ These models run on SGLang-JAX's TT backend and libtt. Matmul weights, including
 <table class="perf-table">
 <thead><tr><th scope="col">Model</th><th scope="col">Metric</th><th scope="col">1 chip</th><th scope="col">2 chips</th><th scope="col">4 chips</th></tr></thead>
 <tbody>
-<tr class="perf-decode"><th scope="rowgroup" rowspan="3"><a href="https://huggingface.co/Qwen/Qwen3-8B">Qwen3-8B</a><span class="perf-arch">dense</span></th><td class="perf-metric">decode</td><td>47.0</td><td>81.0</td><td>124.4</td></tr>
-<tr class="perf-sampled"><td class="perf-metric">sampled</td><td>45.2</td><td>75.1</td><td>110.9</td></tr>
-<tr class="perf-ttft"><td class="perf-metric">first token</td><td>113</td><td>76</td><td>54</td></tr>
+<tr class="perf-decode"><th scope="rowgroup" rowspan="3"><a href="https://huggingface.co/Qwen/Qwen3-8B">Qwen3-8B</a><span class="perf-arch">dense</span></th><td class="perf-metric">decode</td><td>46.9</td><td>80.6</td><td>123.5</td></tr>
+<tr class="perf-sampled"><td class="perf-metric">sampled</td><td>45.0</td><td>74.8</td><td>110.5</td></tr>
+<tr class="perf-ttft"><td class="perf-metric">first token</td><td>106</td><td>73</td><td>52</td></tr>
 </tbody>
 <tbody>
-<tr class="perf-decode"><th scope="rowgroup" rowspan="3"><a href="https://huggingface.co/Qwen/Qwen3-14B">Qwen3-14B</a><span class="perf-arch">dense</span></th><td class="perf-metric">decode</td><td>27.0</td><td>49.4</td><td>83.3</td></tr>
-<tr class="perf-sampled"><td class="perf-metric">sampled</td><td>26.4</td><td>47.2</td><td>77.2</td></tr>
-<tr class="perf-ttft"><td class="perf-metric">first token</td><td>179</td><td>110</td><td>76</td></tr>
+<tr class="perf-decode"><th scope="rowgroup" rowspan="3"><a href="https://huggingface.co/Qwen/Qwen3-14B">Qwen3-14B</a><span class="perf-arch">dense</span></th><td class="perf-metric">decode</td><td>27.0</td><td>49.5</td><td>83.8</td></tr>
+<tr class="perf-sampled"><td class="perf-metric">sampled</td><td>26.4</td><td>47.3</td><td>77.7</td></tr>
+<tr class="perf-ttft"><td class="perf-metric">first token</td><td>168</td><td>106</td><td>73</td></tr>
 </tbody>
 <tbody>
-<tr class="perf-decode"><th scope="rowgroup" rowspan="3"><a href="https://huggingface.co/Qwen/Qwen3-32B">Qwen3-32B</a><span class="perf-arch">dense</span></th><td class="perf-metric">decode</td><td class="perf-none">—</td><td>22.7</td><td>40.6</td></tr>
+<tr class="perf-decode"><th scope="rowgroup" rowspan="3"><a href="https://huggingface.co/Qwen/Qwen3-32B">Qwen3-32B</a><span class="perf-arch">dense</span></th><td class="perf-metric">decode</td><td class="perf-none">—</td><td>22.7</td><td>40.3</td></tr>
 <tr class="perf-sampled"><td class="perf-metric">sampled</td><td class="perf-none">—</td><td>22.2</td><td>39.0</td></tr>
-<tr class="perf-ttft"><td class="perf-metric">first token</td><td class="perf-none">—</td><td>229</td><td>147</td></tr>
+<tr class="perf-ttft"><td class="perf-metric">first token</td><td class="perf-none">—</td><td>218</td><td>143</td></tr>
 </tbody>
 <tbody>
-<tr class="perf-decode"><th scope="rowgroup" rowspan="3"><a href="https://huggingface.co/Qwen/Qwen3.5-9B">Qwen3.5-9B</a><span class="perf-arch">hybrid</span></th><td class="perf-metric">decode</td><td>43.5</td><td>74.7</td><td>117.0</td></tr>
-<tr class="perf-sampled"><td class="perf-metric">sampled</td><td>41.1</td><td>66.7</td><td>98.3</td></tr>
-<tr class="perf-ttft"><td class="perf-metric">first token</td><td>159</td><td>108</td><td>78</td></tr>
+<tr class="perf-decode"><th scope="rowgroup" rowspan="3"><a href="https://huggingface.co/Qwen/Qwen3.5-9B">Qwen3.5-9B</a><span class="perf-arch">hybrid</span></th><td class="perf-metric">decode</td><td>43.6</td><td>74.9</td><td>117.8</td></tr>
+<tr class="perf-sampled"><td class="perf-metric">sampled</td><td>41.2</td><td>67.2</td><td>99.3</td></tr>
+<tr class="perf-ttft"><td class="perf-metric">first token</td><td>141</td><td>95</td><td>70</td></tr>
 </tbody>
 <tbody>
-<tr class="perf-decode"><th scope="rowgroup" rowspan="3"><a href="https://huggingface.co/Qwen/Qwen3.8-27B">Qwen3.8-27B</a><span class="perf-arch">hybrid</span></th><td class="perf-metric">decode</td><td class="perf-none">—</td><td>26.7</td><td>46.1</td></tr>
-<tr class="perf-sampled"><td class="perf-metric">sampled</td><td class="perf-none">—</td><td>25.6</td><td>42.8</td></tr>
-<tr class="perf-ttft"><td class="perf-metric">first token</td><td class="perf-none">—</td><td>271</td><td>179</td></tr>
+<tr class="perf-decode"><th scope="rowgroup" rowspan="3"><a href="https://huggingface.co/Qwen/Qwen3.8-27B">Qwen3.8-27B</a><span class="perf-arch">hybrid</span></th><td class="perf-metric">decode</td><td class="perf-none">—</td><td>26.8</td><td>46.6</td></tr>
+<tr class="perf-sampled"><td class="perf-metric">sampled</td><td class="perf-none">—</td><td>25.7</td><td>43.5</td></tr>
+<tr class="perf-ttft"><td class="perf-metric">first token</td><td class="perf-none">—</td><td>240</td><td>163</td></tr>
 </tbody>
 <tbody>
-<tr class="perf-decode"><th scope="rowgroup" rowspan="3"><a href="https://huggingface.co/Qwen/Qwen3-30B-A3B">Qwen3-30B-A3B</a><span class="perf-arch">MoE</span></th><td class="perf-metric">decode</td><td class="perf-none">—</td><td>104.3</td><td>127.4</td></tr>
-<tr class="perf-sampled"><td class="perf-metric">sampled</td><td class="perf-none">—</td><td>95.0</td><td>113.5</td></tr>
-<tr class="perf-ttft"><td class="perf-metric">first token</td><td class="perf-none">—</td><td>97</td><td>69</td></tr>
+<tr class="perf-decode"><th scope="rowgroup" rowspan="3"><a href="https://huggingface.co/Qwen/Qwen3-30B-A3B">Qwen3-30B-A3B</a><span class="perf-arch">MoE</span></th><td class="perf-metric">decode</td><td class="perf-none">—</td><td>104.2</td><td>125.2</td></tr>
+<tr class="perf-sampled"><td class="perf-metric">sampled</td><td class="perf-none">—</td><td>94.8</td><td>112.1</td></tr>
+<tr class="perf-ttft"><td class="perf-metric">first token</td><td class="perf-none">—</td><td>93</td><td>67</td></tr>
 </tbody>
 <tbody>
-<tr class="perf-decode"><th scope="rowgroup" rowspan="3"><a href="https://huggingface.co/Qwen/Qwen3.5-35B-A3B">Qwen3.5-35B-A3B</a><span class="perf-arch">MoE</span></th><td class="perf-metric">decode</td><td class="perf-none">—</td><td>88.9</td><td>109.2</td></tr>
-<tr class="perf-sampled"><td class="perf-metric">sampled</td><td class="perf-none">—</td><td>78.2</td><td>92.5</td></tr>
-<tr class="perf-ttft"><td class="perf-metric">first token</td><td class="perf-none">—</td><td>141</td><td>104</td></tr>
+<tr class="perf-decode"><th scope="rowgroup" rowspan="3"><a href="https://huggingface.co/Qwen/Qwen3.5-35B-A3B">Qwen3.5-35B-A3B</a><span class="perf-arch">MoE</span></th><td class="perf-metric">decode</td><td class="perf-none">—</td><td>89.9</td><td>111.2</td></tr>
+<tr class="perf-sampled"><td class="perf-metric">sampled</td><td class="perf-none">—</td><td>79.0</td><td>94.3</td></tr>
+<tr class="perf-ttft"><td class="perf-metric">first token</td><td class="perf-none">—</td><td>124</td><td>95</td></tr>
 </tbody>
 <tbody>
-<tr class="perf-decode"><th scope="rowgroup" rowspan="3"><a href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next">Qwen3.8-Flash-Next</a><span class="perf-arch">MoE</span></th><td class="perf-metric">decode</td><td class="perf-none">—</td><td class="perf-none">—</td><td>42.7</td></tr>
-<tr class="perf-sampled"><td class="perf-metric">sampled</td><td class="perf-none">—</td><td class="perf-none">—</td><td>39.4</td></tr>
-<tr class="perf-ttft"><td class="perf-metric">first token</td><td class="perf-none">—</td><td class="perf-none">—</td><td>810</td></tr>
+<tr class="perf-decode"><th scope="rowgroup" rowspan="3"><a href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next">Qwen3.8-Flash-Next</a><span class="perf-arch">MoE</span></th><td class="perf-metric">decode</td><td class="perf-none">—</td><td class="perf-none">—</td><td>42.2</td></tr>
+<tr class="perf-sampled"><td class="perf-metric">sampled</td><td class="perf-none">—</td><td class="perf-none">—</td><td>38.9</td></tr>
+<tr class="perf-ttft"><td class="perf-metric">first token</td><td class="perf-none">—</td><td class="perf-none">—</td><td>508</td></tr>
 </tbody>
 </table>
 
 A dash means the model doesn't fit on one chip or we haven't run that configuration yet. Dense models use full attention in every layer; the hybrid models (Qwen3.5, Qwen3.8) mix gated DeltaNet layers with full attention. The mixture-of-experts (MoE) models run each token through a few of their experts, with the experts split over the chips. Qwen3-30B-A3B and Qwen3.5-35B-A3B use 8 of 128 and 256 experts, about 3B active parameters, and need at least two chips; Qwen3.8-Flash-Next uses 10 of 512 and needs four. Qwen3.5-35B-A3B and Qwen3.8-Flash-Next are also hybrid.
 
-Measured on a [QuietBox 2](../hardware/#quietbox-2) with libtt 0.2.2 and SGLang-JAX `6282ec6`, using the [inference recipe](@/docs/inference.md) with `--tp-size` set to the chip count, overlap scheduling on (remove `--disable-overlap-schedule` from the launch command) and `JAX_DEFAULT_PRNG_IMPL=unsafe_rbg` (see [Sampling](#sampling)). Each number decodes 128 tokens, one request at a time and without [speculative decoding](#speculative-decoding), taking the median of five runs after two warmups. [How we measure](#how-we-measure) has the prompts, the timing and a script that takes the same measurements.
+Measured on a [QuietBox 2](../hardware/#quietbox-2) with [libtt `f7d91ba`](https://github.com/pcmoritz/libtt/commit/f7d91bae496203df3350d4510f2a38e8b7b357f1) and [SGLang-JAX `6282ec6`](https://github.com/relativity-project/sglang-jax/commit/6282ec69b80afa21007aef03920d96191557c52c), using the [inference recipe](@/docs/inference.md) with `--tp-size` set to the chip count, overlap scheduling on (remove `--disable-overlap-schedule` from the launch command) and `JAX_DEFAULT_PRNG_IMPL=unsafe_rbg` (see [Sampling](#sampling)). Each number decodes 128 tokens, one request at a time and without [speculative decoding](#speculative-decoding), taking the median of five runs after two warmups. [How we measure](#how-we-measure) has the prompts, the timing and a script that takes the same measurements.
 
 ## Sampling
 
@@ -66,17 +66,17 @@ Set `JAX_DEFAULT_PRNG_IMPL=unsafe_rbg` in the launch command's environment when 
 export JAX_DEFAULT_PRNG_IMPL=unsafe_rbg
 ```
 
-It makes JAX draw its random bits with libtt's native generator. JAX's default Threefry generator adds about 18 ms to every sampled token on Blackhole for the Qwen3 models' 151,936-token vocabulary, and 29 ms for Qwen3.8-Flash-Next's 248,320. That slows sampled decode on one chip from 45.2 to about 25 tokens per second for Qwen3-8B.
+This switches JAX from its default Threefry generator to libtt's native random number generator. The cost of sampling depends in part on the size of the vocabulary. Qwen3-8B has 151,936 entries and Qwen3.8-Flash-Next has 248,320.
 
-With it, sampling at temperature 0.7 adds 0.8 to 1.0 ms per token for the Qwen3 models and 1.3 to 2.0 ms for Qwen3.5 and Qwen3.8, whose vocabulary is larger. Its share grows as decode gets faster: from 2% for Qwen3-32B on two chips to 16% for Qwen3.5-9B on four. `top_p` and `top_k` each add a search over the vocabulary to every step, and a request that sets only `temperature` runs neither. Qwen3-8B, one request, tokens per second:
+With this setting, sampling at temperature 0.7 adds 0.8 to 1.0 ms per token for Qwen3 and 1.3 to 2.0 ms for Qwen3.5 and Qwen3.8. Each of `top_p` and `top_k` adds a search over the vocabulary. The table shows tokens per second for one Qwen3-8B request.
 
 | Sampling parameters | 1 chip | 4 chips |
 | --- | ---: | ---: |
-| greedy (`temperature: 0`) | 47.0 | 124.4 |
-| `temperature: 0.7` | 45.2 | 110.9 |
-| `temperature: 0.7, top_p: 0.95` | 39.9 | 83.6 |
-| `temperature: 0.7, top_k: 20` | 39.9 | 83.6 |
-| `temperature: 0.7, top_p: 0.95, top_k: 20` | 35.6 | 66.8 |
+| greedy (`temperature: 0`) | 46.9 | 123.5 |
+| `temperature: 0.7` | 45.0 | 110.5 |
+| `temperature: 0.7, top_p: 0.95` | 39.6 | 82.7 |
+| `temperature: 0.7, top_k: 20` | 39.6 | 82.8 |
+| `temperature: 0.7, top_p: 0.95, top_k: 20` | 35.2 | 65.7 |
 
 In a batch, a search runs for every request as long as any request in the batch needs it. `min_p` filters without a search.
 
@@ -89,42 +89,42 @@ Decode throughput on four chips with several requests in flight. Each request se
 <table class="perf-table">
 <thead><tr><th scope="col">Model</th><th scope="col">Metric</th><th scope="col">1 request</th><th scope="col">4 requests</th><th scope="col">8 requests</th><th scope="col">16 requests</th></tr></thead>
 <tbody>
-<tr class="perf-total"><th scope="rowgroup" rowspan="2"><a href="https://huggingface.co/Qwen/Qwen3-8B">Qwen3-8B</a><span class="perf-arch">dense</span></th><td class="perf-metric">total</td><td>120</td><td>439</td><td>770</td><td>1139</td></tr>
-<tr class="perf-decode"><td class="perf-metric">per user</td><td>123.1</td><td>117.3</td><td>105.6</td><td>82.6</td></tr>
+<tr class="perf-total"><th scope="rowgroup" rowspan="2"><a href="https://huggingface.co/Qwen/Qwen3-8B">Qwen3-8B</a><span class="perf-arch">dense</span></th><td class="perf-metric">total</td><td>119</td><td>435</td><td>760</td><td>1126</td></tr>
+<tr class="perf-decode"><td class="perf-metric">per user</td><td>122.2</td><td>116.0</td><td>104.2</td><td>81.1</td></tr>
 </tbody>
 <tbody>
-<tr class="perf-total"><th scope="rowgroup" rowspan="2"><a href="https://huggingface.co/Qwen/Qwen3-14B">Qwen3-14B</a><span class="perf-arch">dense</span></th><td class="perf-metric">total</td><td>81</td><td>302</td><td>541</td><td>902</td></tr>
-<tr class="perf-decode"><td class="perf-metric">per user</td><td>82.6</td><td>79.3</td><td>73.0</td><td>64.0</td></tr>
+<tr class="perf-total"><th scope="rowgroup" rowspan="2"><a href="https://huggingface.co/Qwen/Qwen3-14B">Qwen3-14B</a><span class="perf-arch">dense</span></th><td class="perf-metric">total</td><td>81</td><td>304</td><td>547</td><td>897</td></tr>
+<tr class="perf-decode"><td class="perf-metric">per user</td><td>83.0</td><td>79.9</td><td>74.0</td><td>63.9</td></tr>
 </tbody>
 <tbody>
-<tr class="perf-total"><th scope="rowgroup" rowspan="2"><a href="https://huggingface.co/Qwen/Qwen3-32B">Qwen3-32B</a><span class="perf-arch">dense</span></th><td class="perf-metric">total</td><td>39</td><td>148</td><td>274</td><td>444</td></tr>
-<tr class="perf-decode"><td class="perf-metric">per user</td><td>40.3</td><td>39.0</td><td>37.3</td><td>32.6</td></tr>
+<tr class="perf-total"><th scope="rowgroup" rowspan="2"><a href="https://huggingface.co/Qwen/Qwen3-32B">Qwen3-32B</a><span class="perf-arch">dense</span></th><td class="perf-metric">total</td><td>39</td><td>147</td><td>273</td><td>476</td></tr>
+<tr class="perf-decode"><td class="perf-metric">per user</td><td>40.2</td><td>38.7</td><td>37.0</td><td>32.9</td></tr>
 </tbody>
 <tbody>
-<tr class="perf-total"><th scope="rowgroup" rowspan="2"><a href="https://huggingface.co/Qwen/Qwen3.5-9B">Qwen3.5-9B</a><span class="perf-arch">hybrid</span></th><td class="perf-metric">total</td><td>113</td><td>392</td><td>660</td><td>999</td></tr>
-<tr class="perf-decode"><td class="perf-metric">per user</td><td>116.7</td><td>104.9</td><td>88.7</td><td>71.1</td></tr>
+<tr class="perf-total"><th scope="rowgroup" rowspan="2"><a href="https://huggingface.co/Qwen/Qwen3.5-9B">Qwen3.5-9B</a><span class="perf-arch">hybrid</span></th><td class="perf-metric">total</td><td>114</td><td>400</td><td>678</td><td>1033</td></tr>
+<tr class="perf-decode"><td class="perf-metric">per user</td><td>117.5</td><td>106.8</td><td>91.2</td><td>73.7</td></tr>
 </tbody>
 <tbody>
-<tr class="perf-total"><th scope="rowgroup" rowspan="2"><a href="https://huggingface.co/Qwen/Qwen3.8-27B">Qwen3.8-27B</a><span class="perf-arch">hybrid</span></th><td class="perf-metric">total</td><td>45</td><td>160</td><td>284</td><td>448</td></tr>
-<tr class="perf-decode"><td class="perf-metric">per user</td><td>46.0</td><td>42.1</td><td>38.0</td><td>30.9</td></tr>
+<tr class="perf-total"><th scope="rowgroup" rowspan="2"><a href="https://huggingface.co/Qwen/Qwen3.8-27B">Qwen3.8-27B</a><span class="perf-arch">hybrid</span></th><td class="perf-metric">total</td><td>45</td><td>164</td><td>291</td><td>458</td></tr>
+<tr class="perf-decode"><td class="perf-metric">per user</td><td>46.5</td><td>43.0</td><td>38.8</td><td>31.7</td></tr>
 </tbody>
 <tbody>
-<tr class="perf-total"><th scope="rowgroup" rowspan="2"><a href="https://huggingface.co/Qwen/Qwen3-30B-A3B">Qwen3-30B-A3B</a><span class="perf-arch">MoE</span></th><td class="perf-metric">total</td><td>121</td><td>424</td><td>707</td><td>1014</td></tr>
-<tr class="perf-decode"><td class="perf-metric">per user</td><td>125.8</td><td>114.8</td><td>96.9</td><td>73.8</td></tr>
+<tr class="perf-total"><th scope="rowgroup" rowspan="2"><a href="https://huggingface.co/Qwen/Qwen3-30B-A3B">Qwen3-30B-A3B</a><span class="perf-arch">MoE</span></th><td class="perf-metric">total</td><td>120</td><td>418</td><td>694</td><td>1007</td></tr>
+<tr class="perf-decode"><td class="perf-metric">per user</td><td>123.9</td><td>113.0</td><td>98.8</td><td>73.5</td></tr>
 </tbody>
 <tbody>
-<tr class="perf-total"><th scope="rowgroup" rowspan="2"><a href="https://huggingface.co/Qwen/Qwen3.5-35B-A3B">Qwen3.5-35B-A3B</a><span class="perf-arch">MoE</span></th><td class="perf-metric">total</td><td>104</td><td>342</td><td>566</td><td>820</td></tr>
-<tr class="perf-decode"><td class="perf-metric">per user</td><td>108.6</td><td>92.2</td><td>77.3</td><td>58.2</td></tr>
+<tr class="perf-total"><th scope="rowgroup" rowspan="2"><a href="https://huggingface.co/Qwen/Qwen3.5-35B-A3B">Qwen3.5-35B-A3B</a><span class="perf-arch">MoE</span></th><td class="perf-metric">total</td><td>106</td><td>348</td><td>571</td><td>845</td></tr>
+<tr class="perf-decode"><td class="perf-metric">per user</td><td>110.7</td><td>93.9</td><td>77.3</td><td>59.6</td></tr>
 </tbody>
 <tbody>
-<tr class="perf-total"><th scope="rowgroup" rowspan="2"><a href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next">Qwen3.8-Flash-Next</a><span class="perf-arch">MoE</span></th><td class="perf-metric">total</td><td>39</td><td>100</td><td>145</td><td>170</td></tr>
-<tr class="perf-decode"><td class="perf-metric">per user</td><td>42.2</td><td>27.9</td><td>21.3</td><td>11.6</td></tr>
+<tr class="perf-total"><th scope="rowgroup" rowspan="2"><a href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next">Qwen3.8-Flash-Next</a><span class="perf-arch">MoE</span></th><td class="perf-metric">total</td><td>39</td><td>104</td><td>148</td><td>199</td></tr>
+<tr class="perf-decode"><td class="perf-metric">per user</td><td>41.4</td><td>28.0</td><td>20.5</td><td>13.3</td></tr>
 </tbody>
 </table>
 
 To serve more requests at once, raise `--max-running-requests` and `--max-total-tokens` in the launch command (we used 16 and 4096). For Qwen3.5 and Qwen3.8, also set `--max-recurrent-state-size` to the same value as `--max-running-requests`; otherwise SGLang-JAX keeps a quarter of the recurrent state slots in reserve and runs at most 12 of 16 requests at once.
 
-These batched numbers are greedy and also use overlap scheduling, with the same libtt and SGLang-JAX as above.
+These batches used greedy decoding and overlap scheduling. We used the same versions as above, except for the Qwen3.5-35B-A3B row, which we repeated with [libtt `87c1293`](https://github.com/pcmoritz/libtt/commit/87c1293e5a0de14142f4779b08ddaf905bc39df5). New prefill shapes can still trigger compilation after warmup. In one batch for this model, it took 6.1 seconds for all four requests to receive their first token. In the other two, it took less than 118 ms. We included all three batches in the median.
 
 ## SGLang-TorchTPU
 
@@ -171,7 +171,7 @@ These batched numbers are greedy and also use overlap scheduling, with the same 
 </tbody>
 </table>
 
-A dash means the model doesn't fit on one chip. Across these configurations, greedy decode reaches 73% to 99% of the [SGLang-JAX rates above](#supported-models). The first token takes 1.7 to 2.1 times as long. With [16 requests in flight](#batched-throughput-with-sglang-torchtpu), total throughput reaches 51% to 79% of the SGLang-JAX rates. The two servers use different weight formats and libtt revisions.
+A dash means the model doesn't fit on one chip. Across these configurations, greedy decode reaches 73% to 99% of the [SGLang-JAX rates above](#supported-models). The first token takes 1.8 to 2.3 times as long. With [16 requests in flight](#batched-throughput-with-sglang-torchtpu), total throughput reaches 50% to 73% of the SGLang-JAX rates. The two servers use different weight formats.
 
 We measured on the same QuietBox 2 with [libtt `f7d91ba`](https://github.com/pcmoritz/libtt/commit/f7d91bae496203df3350d4510f2a38e8b7b357f1), [SGLang-TorchTPU `41c939c`](https://github.com/sgl-project/sglang-torchtpu/commit/41c939c9754c5bb56721c032f376cedc009e1b1c), torch_tpu 0.3.0 and PyTorch 2.13.0. The [MTP](#mtp) and [DFlash](#dflash) draft runs use [libtt `0f4d05f`](https://github.com/pcmoritz/libtt/commit/0f4d05f7eb1871b78e0bc74636da5c18d635c8e9) to fix a product reduction that fails during trace capture on `f7d91ba`.
 
@@ -245,16 +245,18 @@ Qwen3.5 and Qwen3.8 checkpoints include a multi-token prediction (MTP) layer, wh
 
 | Request | Chips | Without draft | With draft | Speedup |
 | --- | ---: | ---: | ---: | ---: |
-| greedy, 5-token prompt | 4 | 46.0 | 119.8 | 2.6× |
-| greedy, 19-token code request | 4 | 46.0 | 102.7 | 2.2× |
-| greedy, 215-token summarization request | 4 | 45.7 | 56.8 | 1.2× |
-| temperature 0.7, 5-token prompt | 4 | 42.8 | 100.7 | 2.4× |
-| greedy, 5-token prompt | 2 | 26.7 | 72.2 | 2.7× |
-| greedy, 19-token code request | 2 | 26.7 | 61.9 | 2.3× |
-| greedy, 215-token summarization request | 2 | 26.6 | 38.6 | 1.5× |
-| temperature 0.7, 5-token prompt | 2 | 25.6 | 53.5 | 2.1× |
+| greedy, 5-token prompt | 4 | 46.6 | 120.2 | 2.6× |
+| greedy, 19-token code request | 4 | 46.5 | 103.1 | 2.2× |
+| greedy, 215-token summarization request | 4 | 46.3 | 105.7 | 2.3× |
+| temperature 0.7, 5-token prompt | 4 | 43.4 | 70.7 | 1.6× |
+| greedy, 5-token prompt | 2 | 26.7 | 72.0 | 2.7× |
+| greedy, 19-token code request | 2 | 26.7 | 60.1 | 2.2× |
+| greedy, 215-token summarization request | 2 | 26.7 | 63.2 | 2.4× |
+| temperature 0.7, 5-token prompt | 2 | 25.7 | 52.6 | 2.1× |
 
-The greedy text is the same with and without the draft, except for what the model writes on two chips after it has finished answering the summarization request (the requests ignore the end-of-sequence token). The speedup depends on how many of the proposed tokens the model accepts, which varies with the text: it is smallest on the summarization request. Sampling at temperature 0.7 keeps most of it.
+The server reported an average acceptance length of 3.55 tokens per step on four chips and 3.59 on two. The speedup depends on how many tokens the draft predicts correctly. With sampling on four chips, the five runs ranged from 66.5 to 117.8 tokens/s.
+
+Greedy outputs matched with and without the draft in five of the six comparisons. On the two-chip code request they first differed after 572 characters.
 
 SGLang-JAX supports it since [pull request #9](https://github.com/relativity-project/sglang-jax/pull/9). To turn it on, add these flags to the launch command and remove `--disable-overlap-schedule`:
 
@@ -302,8 +304,8 @@ SGLang-TorchTPU loads the MTP layer from the same checkpoint, so you can omit th
 
 | Prompt | Without draft | With draft | Speedup |
 | --- | ---: | ---: | ---: |
-| 19-token code request | 44.6 | 114.7 | 2.6× |
-| 215-token summarization request | 43.8 | 58.3 | 1.3× |
+| 19-token code request | 44.3 | 117.8 | 2.7× |
+| 215-token summarization request | 43.9 | 61.9 | 1.4× |
 
 To turn it on, add these flags to the launch command:
 
@@ -316,7 +318,9 @@ To turn it on, add these flags to the launch command:
   --max-total-tokens 4096
 ```
 
-Keep `--disable-overlap-schedule` from the recipe with these flags: SGLang-JAX only runs DFlash with overlap scheduling when `--speculative-num-draft-tokens` is one more than `--speculative-num-steps`. We measured the numbers above with `--disable-overlap-schedule` and the same libtt and SGLang-JAX as above.
+With and without the draft, greedy text first differed after 254 characters on code and 413 on summarization.
+
+Keep `--disable-overlap-schedule` from the recipe. SGLang-JAX runs DFlash with overlap scheduling only when `--speculative-num-draft-tokens` is one more than `--speculative-num-steps`. We used the same libtt and SGLang-JAX as above.
 
 SGLang-TorchTPU runs DFlash on one chip too. Qwen3-8B-FP8 with the same draft, in tokens per second:
 
