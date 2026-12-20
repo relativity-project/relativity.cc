@@ -8,6 +8,8 @@ weight = 35
 
 This path is **experimental**. With libtt 0.2.2 it serves the Qwen3 dense models and the Qwen3.5 and Qwen3.8 [hybrid models](#hybrid-models) with BF16 or [FP8](#fp8-weights) weights, and two of the [mixture-of-experts models](#mixture-of-experts-models) with FP8 weights, on one chip or with tensor parallelism over several. The [models page](@/models/_index.md#sglang-torchtpu) has its speeds next to those of [SGLang-JAX](@/docs/inference.md). See [Limitations](#limitations) for what SGLang-TorchTPU doesn't run yet, and [Work in progress](#work-in-progress) for what comes next.
 
+For text, images and video, follow the separate [Muse Glimmer 1.5 guide](@/docs/muse-glimmer.md). It uses a pinned SGLang-TorchTPU fork, torch_tpu 0.3 and a source build of libtt.
+
 ## How it fits together
 
 ```text
